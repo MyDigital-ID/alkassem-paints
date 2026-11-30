@@ -12,61 +12,61 @@
    "n": "أبيض",
    "h": "#ffffff",
    "id": "c1",
-   "hidden": false
+   "hidden": true
   },
   {
    "n": "أوف وايت",
    "h": "#f5f0e1",
    "id": "c2",
-   "hidden": false
+   "hidden": true
   },
   {
    "n": "بيج",
    "h": "#d9c7a1",
    "id": "c3",
-   "hidden": false
+   "hidden": true
   },
   {
    "n": "رمادي",
    "h": "#9e9e9e",
    "id": "c4",
-   "hidden": false
+   "hidden": true
   },
   {
    "n": "أسود",
    "h": "#212121",
    "id": "c5",
-   "hidden": false
+   "hidden": true
   },
   {
    "n": "أحمر",
    "h": "#d32f2f",
    "id": "c6",
-   "hidden": false
+   "hidden": true
   },
   {
    "n": "برتقالي",
    "h": "#f57c00",
    "id": "c7",
-   "hidden": false
+   "hidden": true
   },
   {
    "n": "أصفر",
    "h": "#fbc02d",
    "id": "c8",
-   "hidden": false
+   "hidden": true
   },
   {
    "n": "أخضر",
    "h": "#388e3c",
    "id": "c9",
-   "hidden": false
+   "hidden": true
   },
   {
    "n": "سماوي",
    "h": "#4fc3f7",
    "id": "c10",
-   "hidden": false
+   "hidden": true
   },
   {
    "n": "أزرق",
@@ -78,13 +78,13 @@
    "n": "بنفسجي",
    "h": "#7b1fa2",
    "id": "c12",
-   "hidden": false
+   "hidden": true
   },
   {
    "n": "بني",
    "h": "#6d4c41",
    "id": "c13",
-   "hidden": false
+   "hidden": true
   }
  ],
  "sections": [
@@ -96,7 +96,7 @@
     {
      "id": "p1",
      "name": "عبوات الدهان",
-     "img": "https://images.unsplash.com/photo-1562184552-997c461abbe6?w=600&q=80",
+     "img": "assets/uploads/1796006075790.jpg",
      "hidden": false,
      "items": [
       {
