@@ -102,7 +102,7 @@
       {
        "id": "i1",
        "name": "دهانات مائية",
-       "img": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80",
+       "img": "assets/uploads/1796010518242.jpg",
        "d": "",
        "opts": [
         {
@@ -135,7 +135,15 @@
        "variants": [],
        "acc": [],
        "hidden": false,
-       "featured": true
+       "featured": true,
+       "cl": [
+        {
+         "id": "lmx2q9ssli21",
+         "c": "c13",
+         "img": "assets/uploads/1796010624352.jpg",
+         "hidden": false
+        }
+       ]
       },
       {
        "id": "i2",
@@ -173,7 +181,15 @@
        "variants": [],
        "acc": [],
        "hidden": false,
-       "featured": true
+       "featured": true,
+       "cl": [
+        {
+         "id": "lmx2q9ssmqp2",
+         "c": "c11",
+         "img": "",
+         "hidden": false
+        }
+       ]
       },
       {
        "id": "i3",
@@ -211,7 +227,15 @@
        "variants": [],
        "acc": [],
        "hidden": false,
-       "featured": false
+       "featured": false,
+       "cl": [
+        {
+         "id": "lmx2q9ssm6h2",
+         "c": "c11",
+         "img": "",
+         "hidden": false
+        }
+       ]
       },
       {
        "id": "i4",
@@ -249,7 +273,15 @@
        "variants": [],
        "acc": [],
        "hidden": false,
-       "featured": false
+       "featured": false,
+       "cl": [
+        {
+         "id": "lmx2q9ssmzza",
+         "c": "c11",
+         "img": "",
+         "hidden": false
+        }
+       ]
       },
       {
        "id": "i5",
@@ -287,7 +319,15 @@
        "variants": [],
        "acc": [],
        "hidden": false,
-       "featured": false
+       "featured": false,
+       "cl": [
+        {
+         "id": "lmx2q9ssm157",
+         "c": "c11",
+         "img": "",
+         "hidden": false
+        }
+       ]
       },
       {
        "id": "i6",
@@ -325,7 +365,15 @@
        "variants": [],
        "acc": [],
        "hidden": false,
-       "featured": false
+       "featured": false,
+       "cl": [
+        {
+         "id": "lmx2q9ssmwh5",
+         "c": "c11",
+         "img": "",
+         "hidden": false
+        }
+       ]
       },
       {
        "id": "i7",
@@ -363,7 +411,15 @@
        "variants": [],
        "acc": [],
        "hidden": false,
-       "featured": false
+       "featured": false,
+       "cl": [
+        {
+         "id": "lmx2q9ssm1vg",
+         "c": "c11",
+         "img": "",
+         "hidden": false
+        }
+       ]
       },
       {
        "id": "i8",
@@ -401,7 +457,15 @@
        "variants": [],
        "acc": [],
        "hidden": false,
-       "featured": false
+       "featured": false,
+       "cl": [
+        {
+         "id": "lmx2q9ssmg0f",
+         "c": "c11",
+         "img": "",
+         "hidden": false
+        }
+       ]
       },
       {
        "id": "i9",
@@ -439,7 +503,15 @@
        "variants": [],
        "acc": [],
        "hidden": false,
-       "featured": false
+       "featured": false,
+       "cl": [
+        {
+         "id": "lmx2q9ssmnd6",
+         "c": "c11",
+         "img": "",
+         "hidden": false
+        }
+       ]
       },
       {
        "id": "i10",
@@ -477,7 +549,15 @@
        "variants": [],
        "acc": [],
        "hidden": false,
-       "featured": false
+       "featured": false,
+       "cl": [
+        {
+         "id": "lmx2q9ssm3jk",
+         "c": "c11",
+         "img": "",
+         "hidden": false
+        }
+       ]
       },
       {
        "id": "i11",
@@ -515,7 +595,15 @@
        "variants": [],
        "acc": [],
        "hidden": false,
-       "featured": false
+       "featured": false,
+       "cl": [
+        {
+         "id": "lmx2q9ssm37d",
+         "c": "c11",
+         "img": "",
+         "hidden": false
+        }
+       ]
       },
       {
        "id": "i12",
@@ -553,7 +641,15 @@
        "variants": [],
        "acc": [],
        "hidden": false,
-       "featured": false
+       "featured": false,
+       "cl": [
+        {
+         "id": "lmx2q9ssmq0l",
+         "c": "c11",
+         "img": "",
+         "hidden": false
+        }
+       ]
       },
       {
        "id": "i13",
@@ -591,7 +687,15 @@
        "variants": [],
        "acc": [],
        "hidden": false,
-       "featured": false
+       "featured": false,
+       "cl": [
+        {
+         "id": "lmx2q9ssmsaz",
+         "c": "c11",
+         "img": "",
+         "hidden": false
+        }
+       ]
       }
      ]
     },
