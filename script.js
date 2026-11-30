@@ -38,24 +38,24 @@ function cf(){const r=$('#cf');if(!r)return;const c=r.getBoundingClientRect(),mi
 function ofc(k){const c=$('#cf'),e=c.children[k],r=c.getBoundingClientRect(),b=e.getBoundingClientRect();if(Math.abs(b.left+b.width/2-(r.left+r.width/2))>b.width*.25)return e.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});off(k)}
 function off(k){const o=OF[k];m(`<h3>${o.t}</h3><div class="pim">${im(o.img)}</div><p>${o.d||''}</p><p><s>${fmt(o.old)} ج</s> <span class="pr">${fmt(o.p)} ج</span></p><div class="r"><button class="b" onclick="add({n:'${o.t}',d:'عرض',p:${o.p},q:1,inq:''})">أضف للسلة</button><button class="b2" onclick="cm()">إغلاق</button></div>`)}
 /* صفحة المنتج: أنواع + ملحقات */
-const pal=it=>D.colors.filter(c=>!c.hidden&&(!it.cset||it.cset.includes(c.id)));
+const pal=it=>it.cl?it.cl.filter(e=>!e.hidden).map(e=>{const c=D.colors.find(x=>x.id==e.c);return c?{...c,img:e.img||''}:null}).filter(Boolean):D.colors.filter(c=>!c.hidden&&(!it.cset||it.cset.includes(c.id)));
 const cur=()=>{const v=vis(P.it.variants);return v.length?v[Math.min(P.vi,v.length-1)]:null};
 const accs=()=>{const v=cur();return vis(P.it.acc).concat(v?vis(v.acc):[])};
-function pop(a,b,c){P={it:D.sections.find(x=>x.id==a).subs.find(x=>x.id==b).items.find(x=>x.id==c),vi:0,oi:null,k:'',cu:'',q:1,qr:{},ac:null};rp()}
+function pop(a,b,c){P={ci:'',it:D.sections.find(x=>x.id==a).subs.find(x=>x.id==b).items.find(x=>x.id==c),vi:0,oi:null,k:'',cu:'',q:1,qr:{},ac:null};rp()}
 function rp(){const it=P.it,V=vis(it.variants),v=cur(),os=v?(v.opts||[]):(it.opts||[]),qr=it.qrows&&!v,ol=v?(v.ol||'الاختيار'):'الحجم',as=accs();
  if(os.length==1&&P.oi==null)P.oi=0;const t=$('#md').scrollTop;
- m(`<h3>${it.name}</h3><div class="pim">${im((v&&v.img)||it.img)}</div>
+ m(`<h3>${it.name}</h3><div class="pim">${im(P.ci||(v&&v.img)||it.img)}</div>
  ${V.length?`<div class="lb">الأنواع المتاحة</div><div class="nums">${V.map((x,k)=>`<button class="nb${k==P.vi?' on':''}" onclick="sv2(${k})" aria-label="${x.n}">${k+1}</button>`).join('')}</div><div class="vd"><b>${v.n}</b>${v.d?`<p>${v.d}</p>`:''}${os.length?'':`<div class="pr">${fmt(v.p)} ج</div>`}</div>`:(it.d?`<p>${it.d}</p>`:'')}
  ${qr?`<div class="qr">${os.map((x,k)=>`<div class="qrow"><span>${x.l}<small>${fmt(x.p)} ج</small></span><div class="st"><button onclick="qs(${k},-1)">−</button><b id="q${k}">${P.qr[k]||0}</b><button onclick="qs(${k},1)">+</button></div></div>`).join('')}</div>`
   :os.length?`<div class="lb">${ol}</div><div class="ch">${os.map((x,k)=>`<button class="chp${k==P.oi?' on':''}" onclick="so(${k})">${x.l}${x.p?`<small>${fmt(x.p)} ج</small>`:''}</button>`).join('')}</div>`:''}
- ${it.colors?`<div class="lb">اللون</div><div class="cl">${pal(it).map((c,k)=>`<button class="sw${P.k==c.n?' on':''}" onclick="sk(${k})"><i style="background:${c.h}"></i>${c.n}</button>`).join('')}</div><input id="cu" placeholder="أو اكتب اللون الذي تبحث عنه" oninput="P.cu=this.value;if(this.value){P.k='';document.querySelectorAll('.sw').forEach(x=>x.classList.remove('on'))}">`:''}
+ ${it.colors?`<div class="lb">اللون</div><div class="cl">${pal(it).map((c,k)=>`<button class="sw${P.k==c.n?' on':''}" onclick="sk(${k})"><i style="background:${c.h}"></i>${c.n}</button>`).join('')}</div><input id="cu" placeholder="أو اكتب اللون الذي تبحث عنه" oninput="P.cu=this.value;if(this.value){P.k='';P.ci='';document.querySelectorAll('.sw').forEach(x=>x.classList.remove('on'))}">`:''}
  ${qr?'':`<div class="qb"><span>الكمية</span><div class="st"><button onclick="qq(-1)">−</button><b id="qv">${P.q}</b><button onclick="qq(1)">+</button></div></div>`}
  <div class="er" id="er"></div><div class="r"><button class="b" onclick="ap()">أضف للسلة</button><button class="b2" onclick="cm()">إغلاق</button></div>
  ${as.length?`<div class="lb">ملحقات</div><div class="acs">${as.map((x,k)=>`<button class="ac${P.ac===k?' on':''}" onclick="sa(${k})">${im(x.img)}<span>${x.n}</span></button>`).join('')}</div>${P.ac!=null&&as[P.ac]?`<div class="ad"><b>${as[P.ac].n}</b>${as[P.ac].d?`<p>${as[P.ac].d}</p>`:''}<div class="pr">${fmt(as[P.ac].p)} ج</div><button class="b" onclick="aa(${P.ac})">أضف الملحق للسلة</button></div>`:''}`:''}`);
  if($('#cu'))$('#cu').value=P.cu;$('#md').scrollTop=t}
 function sv2(k){P.vi=k;P.oi=null;P.ac=null;rp()}
 function so(k){P.oi=k;rp()}
-function sk(k){P.k=pal(P.it)[k].n;P.cu='';rp()}
+function sk(k){const c=pal(P.it)[k];P.k=c.n;P.ci=c.img||'';P.cu='';rp()}
 function sa(k){P.ac=P.ac===k?null:k;rp()}
 function qq(d){P.q=Math.max(1,P.q+d);$("#qv").textContent=P.q}
 function qs(k,d){P.qr[k]=Math.max(0,(P.qr[k]||0)+d);$('#q'+k).textContent=P.qr[k]}
